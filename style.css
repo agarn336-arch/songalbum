@@ -1,0 +1,140 @@
+*{
+    box-sizing : border-box;
+}
+body {
+    background-color: #f6efdf;
+    color:#8b2525;
+    font-family: Georgia, Serif;
+    margin: 0;
+    padding: 30px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.home-link {
+    color: #8b2525;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+}
+.home-link:hover {
+    text-decoration: underline;
+}
+.pin {
+    width: 90px;
+    height: 90px;
+    background-color: #ffdf00;
+    color: black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+    transform: rotate(-12deg);
+}
+main {
+    max-width: 750px;
+    margin: auto;
+}
+.intro {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+letter-spacing: 3px;
+}
+h1{
+    font-size: 45px;
+    font-weight: normal;
+    line-height: 1;
+    margin: 25px 0;
+}
+h1 span{
+    font-size: 110px;
+    font-weight: bold;
+}
+.description {
+    font-size: 17px;
+    line-height: 1.5;
+    font-style: italic;
+}
+.song{
+    background-color: #8b2525;
+    color: #f6efdf;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    margin-bottom:12px;
+    border-radius: 5px;
+}
+.number{
+    font-size: 18px;
+}
+.info{
+    flex: 1;
+}
+.info h2{
+    font-size: 23px;
+    margin: 0 0 6px;
+}
+.info p{
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin: 0;
+}
+.symbol{
+    font-size: 25px;
+}
+.song:hover{
+    background-color: #b54538;
+}
+.about{
+    margin-top: 45px;
+    border-top: 1px solid #8b2525;
+    padding-top: 20px;
+}
+.about h2{
+    font-size: 30px;
+    font-weight: normal;
+}
+.about p{
+    font-size: 17px;
+    line-height: 1.7;
+}
+footer{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 60px;
+    padding: 20px;
+}
+@media (max-width : 600px) {
+    body {
+        padding: 20px;
+    }
+    h1{
+        font-size: 30px;
+    }
+    h1 span{
+        font-size: 80px;
+    }
+    .song{
+        padding: 18px;
+        gap: 15px;
+    }
+    .info h2{
+        font-size: 18px;
+    }
+    .info p{
+        font-size: 11px;
+    }
+}
